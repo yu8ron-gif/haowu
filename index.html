@@ -45,11 +45,6 @@ footer .copy{text-align:center;margin-top:8px;font-size:14px;color:var(--muted)}
 .guide h3{font-size:17px;margin:12px 0 4px;color:var(--o-text)}
 .guide p{font-size:16px;color:#5a4640}
 .guide .src{font-size:14px;color:var(--muted);margin-top:12px}
-.jump{position:sticky;top:0;z-index:10;display:flex;gap:8px;overflow-x:auto;margin:0 -14px;padding:10px 14px;background:var(--cream);scrollbar-width:none}
-.jump::-webkit-scrollbar{display:none}
-.jump a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;background:#fff;border:1px solid var(--line);color:var(--dark);font-size:15px;font-weight:bold;text-decoration:none}
-.jump a:active{background:var(--line)}
-section.batch,section.guide{scroll-margin-top:64px}
 a:focus-visible{outline:3px solid var(--o-text);outline-offset:2px}
 @media (min-width:760px){.wrap{max-width:980px}section.batch{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}section.batch>h2{grid-column:1/-1}}
 </style>
@@ -61,8 +56,8 @@ a:focus-visible{outline:3px solid var(--o-text);outline-offset:2px}
 <p>阿嬤學 3C｜影片裡的好物都在這</p>
 <span class="week">本週好物清單・共 31 樣</span>
 </header>
-<main class="wrap"><nav class="jump" aria-label="快速跳到各批"><a href="#ama3c">阿嬤學 3C</a><a href="#d1222">12/22</a><a href="#d1219">12/19</a><a href="#d1216">12/16</a><a href="#d1215">12/15</a><a href="#d1213">12/13</a><a href="#guide">選購提醒</a></nav>
-<section class="batch" id="ama3c"><h2><span>阿嬤學 3C</span> 系列 <small>每集一樣好物</small></h2>
+<main class="wrap">
+<section class="batch"><h2><span>阿嬤學 3C</span> 系列 <small>每集一樣好物</small></h2>
 <article class="card" id="ama3c-01">
 <img src="img/p16.jpg" alt="藍牙麥克風" width="600" height="450" loading="lazy">
 <div class="body">
@@ -144,7 +139,7 @@ a:focus-visible{outline:3px solid var(--o-text);outline-offset:2px}
 </div>
 </article>
 </section>
-<section class="batch" id="d1222"><h2><span>12/22</span> 這批好物 <small>1 樣</small></h2>
+<section class="batch"><h2><span>12/22</span> 這批好物 <small>1 樣</small></h2>
 <article class="card">
 <img src="img/p31.jpg" alt="智慧插座" width="600" height="450" loading="lazy">
 <div class="body">
@@ -156,7 +151,7 @@ a:focus-visible{outline:3px solid var(--o-text);outline-offset:2px}
 </div>
 </article>
 </section>
-<section class="batch" id="d1219"><h2><span>12/19</span> 這批好物 <small>2 樣</small></h2>
+<section class="batch"><h2><span>12/19</span> 這批好物 <small>2 樣</small></h2>
 <article class="card">
 <img src="img/p25.jpg" alt="感應垃圾桶" width="600" height="450" loading="lazy">
 <div class="body">
@@ -178,7 +173,7 @@ a:focus-visible{outline:3px solid var(--o-text);outline-offset:2px}
 </div>
 </article>
 </section>
-<section class="batch" id="d1216"><h2><span>12/16</span> 這批好物 <small>5 樣</small></h2>
+<section class="batch"><h2><span>12/16</span> 這批好物 <small>5 樣</small></h2>
 <article class="card">
 <img src="img/p01.jpg" alt="學習型遙控器" width="600" height="450" loading="lazy">
 <div class="body">
@@ -230,7 +225,7 @@ a:focus-visible{outline:3px solid var(--o-text);outline-offset:2px}
 </div>
 </article>
 </section>
-<section class="batch" id="d1215"><h2><span>12/15</span> 這批好物 <small>5 樣</small></h2>
+<section class="batch"><h2><span>12/15</span> 這批好物 <small>5 樣</small></h2>
 <article class="card">
 <img src="img/p06.jpg" alt="暖暖包行動電源" width="600" height="450" loading="lazy">
 <div class="body">
@@ -282,7 +277,7 @@ a:focus-visible{outline:3px solid var(--o-text);outline-offset:2px}
 </div>
 </article>
 </section>
-<section class="batch" id="d1213"><h2><span>12/13</span> 這批好物 <small>10 樣</small></h2>
+<section class="batch"><h2><span>12/13</span> 這批好物 <small>10 樣</small></h2>
 <article class="card">
 <img src="img/p11.jpg" alt="注音鍵盤" width="600" height="450" loading="lazy">
 <div class="body">
@@ -384,7 +379,7 @@ a:focus-visible{outline:3px solid var(--o-text);outline-offset:2px}
 </div>
 </article>
 </section>
-<section class="guide" id="guide">
+<section class="guide">
 <h2>選購小提醒</h2>
 <article>
 <h3>智慧插座怎麼選？</h3>
