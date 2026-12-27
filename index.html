@@ -45,6 +45,14 @@ footer .copy{text-align:center;margin-top:8px;font-size:14px;color:var(--muted)}
 .guide h3{font-size:17px;margin:12px 0 4px;color:var(--o-text)}
 .guide p{font-size:16px;color:#5a4640}
 .guide .src{font-size:14px;color:var(--muted);margin-top:12px}
+.song{display:flex;gap:14px;align-items:center;margin-top:18px;padding:12px;background:#fff;border:2px solid var(--o2);border-radius:16px;color:var(--dark);text-decoration:none;box-shadow:0 2px 10px rgba(120,60,30,.08)}
+.song img{width:128px;height:128px;border-radius:12px;object-fit:cover;flex:none}
+.song .t{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.song strong{font-size:20px;line-height:1.35}
+.song .s{font-size:14px;color:var(--muted)}
+.song .go{margin-top:8px;background:var(--o);color:#fff;font-size:16px;font-weight:bold;border-radius:10px;padding:9px 14px}
+.song:active .go{background:var(--o-deep)}
+@media (max-width:350px){.song{gap:10px;padding:10px}.song img{width:92px;height:92px}}
 a:focus-visible{outline:3px solid var(--o-text);outline-offset:2px}
 @media (min-width:760px){.wrap{max-width:980px}section.batch{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}section.batch>h2{grid-column:1/-1}}
 </style>
@@ -57,6 +65,16 @@ a:focus-visible{outline:3px solid var(--o-text);outline-offset:2px}
 <span class="week">本週好物清單・共 42 樣</span>
 </header>
 <main class="wrap">
+<a class="song" id="song-01" href="https://youtube.com/shorts/ZUDpR3CP1YA" target="_blank" rel="noopener" aria-label="到 YouTube 看整首：小牙刷變魔術（刷牙歌）">
+<img src="img/song01.jpg" alt="小牙刷、小兔、小橘貓、小鱷魚在舞台上" width="480" height="480">
+<span class="t">
+<span class="tag">兒歌・刷牙歌</span>
+<strong>小牙刷變魔術</strong>
+<span class="s">整首 2 分 37 秒</span>
+<span class="s">歌曲與畫面為 AI 生成</span>
+<span class="go">到 YouTube 看整首</span>
+</span>
+</a>
 <section class="batch"><h2><span>阿嬤學 3C</span> 系列 <small>每集一樣好物</small></h2>
 <article class="card" id="ama3c-01">
 <img src="img/p16.jpg" alt="藍牙麥克風" width="600" height="450" loading="lazy">
